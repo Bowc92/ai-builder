@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "repository": "Bowc92/ai-builder",
+  "productId": "ai-builder",
+  "scope": "historical-routing-only; preserve existing source and architecture",
+  "primaryRecords": [],
+  "relatedRecords": [
+    {
+      "id": "P015",
+      "name": "AI Builder",
+      "role": "reference-only"
+    }
+  ],
+  "aliasGroups": [],
+  "architecture": {
+    "path": "docs/history/CONSOLIDATED_ARCHITECTURE.md",
+    "baselineBlobSha": "102210920677d577a7d0d3c32cc2a2873bf4feb7"
+  },
+  "rule": "Historical names are discovery keys, not separate products or proof of migrated code. Keep original branches, source, licenses and existing behavior. Do not change runtime or publish private archives based on this index."
+}
