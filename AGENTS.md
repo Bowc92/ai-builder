@@ -14,3 +14,7 @@ AI Builder remains an independently operable development application and is now 
 
 ## Owner command: sync my repos
 When the owner says `sync my repos`, `sync ADAPT2US` or `sync all repos`, follow the latest authorized Bowc92/adapt2us-platform `docs/SYNC_MY_REPOS.md` and `sync/manifest.json`. Start from the central platform repository, run its sync planner and reviewed build runner, then reconcile pending branches, implement missing product integrations, regenerate the public website catalog, test and release only after verified deployment gates. Preserve local changes and existing functionality; no force-push, private-source disclosure or additional spend. If the platform repository is inaccessible, report the blocker rather than improvise. Do not treat a descriptor or successful clone as a working deployment.
+
+## Consolidated ownership and recovery directive — 2026-12-13
+Public AI Builder distribution. Preserve public license, existing preview, independent authoring UX and reviewed public-only code. No private feature imports; use Deploy for release coordination and AI for model adapters.
+Follow the ADAPT2US framework v1.1 master ownership map when authorized access exists. Preserve original source and evidence; historical concepts are not authorization to duplicate another product. Integrate through versioned, tenant-scoped interfaces. Audit current worktrees, branches, tests and licenses before merging; do not delete unrecovered work. No claim of deployed interoperability from documentation.
