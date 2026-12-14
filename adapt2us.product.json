@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "frameworkVersion": "1.0",
+  "productId": "ai-builder",
+  "displayName": "AI Builder",
+  "distribution": "development-support",
+  "role": "support-tool",
+  "canonicalHost": null,
+  "integrationStatus": "contract-only",
+  "standaloneRequired": true
+}
