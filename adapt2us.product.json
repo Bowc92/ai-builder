@@ -1,11 +1,15 @@
 {
   "schemaVersion": 1,
-  "frameworkVersion": "1.0",
+  "frameworkVersion": "1.1",
   "productId": "ai-builder",
-  "displayName": "AI Builder",
-  "distribution": "development-support",
-  "role": "support-tool",
-  "canonicalHost": null,
+  "displayName": "ADAPT2US AI Builder",
+  "distribution": "individual-product",
+  "role": "product-distribution",
+  "canonicalHost": "builder.adapt2us.com",
   "integrationStatus": "contract-only",
-  "standaloneRequired": true
+  "standaloneRequired": true,
+  "domainStatus": "proposed",
+  "accessModel": "verified-account-and-paid-entitlement",
+  "accountFramework": "adapt2us-identity-v1",
+  "billingFramework": "adapt2us-entitlements-v1"
 }
